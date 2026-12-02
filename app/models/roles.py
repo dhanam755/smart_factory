@@ -1,0 +1,9 @@
+from enum import Enum
+
+
+class UserRole(str, Enum):
+    ADMIN = "ADMIN"
+    SALESMAN = "SALESMAN"
+    PRODUCTION_SUPERVISOR = "PRODUCTION_SUPERVISOR"
+    ACCOUNTANT = "ACCOUNTANT"
+    OWNER = "OWNER"
